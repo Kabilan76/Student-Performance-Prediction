@@ -1,0 +1,27 @@
+{
+  "Linear Regression": {
+    "MAE": 5.009,
+    "RMSE": 6.151,
+    "R2": 0.76
+  },
+  "Ridge Regression": {
+    "MAE": 5.009,
+    "RMSE": 6.151,
+    "R2": 0.76
+  },
+  "Decision Tree": {
+    "MAE": 6.199,
+    "RMSE": 7.631,
+    "R2": 0.631
+  },
+  "Random Forest": {
+    "MAE": 5.442,
+    "RMSE": 6.603,
+    "R2": 0.724
+  },
+  "Gradient Boosting": {
+    "MAE": 5.418,
+    "RMSE": 6.616,
+    "R2": 0.723
+  }
+}
